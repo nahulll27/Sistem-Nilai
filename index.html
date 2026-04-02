@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIAKAD - Manajemen Nilai Mahasiswa</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Sistem Nilai Mahasiswa</h1>
+        <p>Input dan kalkulasi nilai akademik secara otomatis</p>
+      </header>
+
+      <section class="form-card">
+        <div class="input-group">
+          <label for="nama">Nama Mahasiswa</label>
+          <input type="text" id="nama" placeholder="Masukkan nama lengkap" />
+        </div>
+
+        <div class="grid-inputs">
+          <div class="input-group">
+            <label for="tugas">Tugas (30%)</label>
+            <input type="number" id="tugas" min="0" max="100" placeholder="0" />
+          </div>
+          <div class="input-group">
+            <label for="uts">UTS (30%)</label>
+            <input type="number" id="uts" min="0" max="100" placeholder="0" />
+          </div>
+          <div class="input-group">
+            <label for="uas">UAS (40%)</label>
+            <input type="number" id="uas" min="0" max="100" placeholder="0" />
+          </div>
+          <button onclick="tambahData()" class="btn-primary">
+            Tambah Data
+          </button>
+        </div>
+      </section>
+
+      <section class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Mahasiswa</th>
+              <th>Tugas</th>
+              <th>UTS</th>
+              <th>UAS</th>
+              <th>Nilai Akhir</th>
+              <th>Grade</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="tabelNilai"></tbody>
+        </table>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
